@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T18:38:31.269Z",
+  "generatedAt": "2026-11-29T18:58:36.225Z",
   "leagueName": "No Haaland No Party",
   "currentGameweek": 12,
   "rules": {
@@ -23,7 +23,7 @@
       "entryId": 5807891,
       "name": "Luke Waddington",
       "teamName": "Dream Team",
-      "totalPoints": 700,
+      "totalPoints": 725,
       "leagueRank": 1,
       "chargeableTransfers": 12,
       "totalTransfers": 22
@@ -32,7 +32,7 @@
       "entryId": 4314776,
       "name": "Tom Pick",
       "teamName": "Wernham Hogg FC",
-      "totalPoints": 687,
+      "totalPoints": 718,
       "leagueRank": 2,
       "chargeableTransfers": 11,
       "totalTransfers": 37
@@ -41,7 +41,7 @@
       "entryId": 2324564,
       "name": "Rob Dawson",
       "teamName": "Squeeze My Iraolas",
-      "totalPoints": 667,
+      "totalPoints": 692,
       "leagueRank": 3,
       "chargeableTransfers": 10,
       "totalTransfers": 35
@@ -50,7 +50,7 @@
       "entryId": 1692757,
       "name": "Jack Greatorex",
       "teamName": "Jack's XI",
-      "totalPoints": 652,
+      "totalPoints": 671,
       "leagueRank": 4,
       "chargeableTransfers": 10,
       "totalTransfers": 18
@@ -59,7 +59,7 @@
       "entryId": 5801945,
       "name": "Tom Dodd",
       "teamName": "Rubber Digne Rapids",
-      "totalPoints": 645,
+      "totalPoints": 664,
       "leagueRank": 5,
       "chargeableTransfers": 3,
       "totalTransfers": 20
@@ -68,7 +68,7 @@
       "entryId": 511719,
       "name": "Mark Austerberry",
       "teamName": "Real Strugglers",
-      "totalPoints": 635,
+      "totalPoints": 659,
       "leagueRank": 6,
       "chargeableTransfers": 12,
       "totalTransfers": 35
@@ -77,7 +77,7 @@
       "entryId": 2742631,
       "name": "Lewis Hughes",
       "teamName": "You Just Got Kaned",
-      "totalPoints": 633,
+      "totalPoints": 652,
       "leagueRank": 7,
       "chargeableTransfers": 11,
       "totalTransfers": 28
@@ -86,7 +86,7 @@
       "entryId": 5590560,
       "name": "Ryan Gaunt",
       "teamName": "Ryans XI",
-      "totalPoints": 574,
+      "totalPoints": 597,
       "leagueRank": 8,
       "chargeableTransfers": 14,
       "totalTransfers": 23
@@ -95,7 +95,7 @@
       "entryId": 2770502,
       "name": "Kyle Mckay",
       "teamName": "Beef Cherki",
-      "totalPoints": 519,
+      "totalPoints": 549,
       "leagueRank": 9,
       "chargeableTransfers": 20,
       "totalTransfers": 33
@@ -365,47 +365,47 @@
         {
           "entryId": 2324564,
           "name": "Rob Dawson",
-          "points": 354
+          "points": 398
         },
         {
           "entryId": 5807891,
           "name": "Luke Waddington",
-          "points": 349
+          "points": 380
         },
         {
           "entryId": 4314776,
           "name": "Tom Pick",
-          "points": 331
-        },
-        {
-          "entryId": 5590560,
-          "name": "Ryan Gaunt",
-          "points": 308
+          "points": 345
         },
         {
           "entryId": 2742631,
           "name": "Lewis Hughes",
-          "points": 306
-        },
-        {
-          "entryId": 5801945,
-          "name": "Tom Dodd",
-          "points": 299
-        },
-        {
-          "entryId": 511719,
-          "name": "Mark Austerberry",
-          "points": 295
+          "points": 328
         },
         {
           "entryId": 1692757,
           "name": "Jack Greatorex",
-          "points": 290
+          "points": 326
+        },
+        {
+          "entryId": 511719,
+          "name": "Mark Austerberry",
+          "points": 317
+        },
+        {
+          "entryId": 5590560,
+          "name": "Ryan Gaunt",
+          "points": 317
         },
         {
           "entryId": 2770502,
           "name": "Kyle Mckay",
-          "points": 289
+          "points": 309
+        },
+        {
+          "entryId": 5801945,
+          "name": "Tom Dodd",
+          "points": 300
         }
       ],
       "owed": [
@@ -955,7 +955,7 @@
       "entryId": 5807891,
       "name": "Luke Waddington",
       "teamName": "Dream Team",
-      "totalPoints": 700,
+      "totalPoints": 725,
       "leagueRank": 1,
       "chargeableTransfers": 12,
       "totalTransfers": 22,
@@ -1105,8 +1105,8 @@
         },
         {
           "gw": 12,
-          "points": 15,
-          "rawPoints": 15,
+          "points": 46,
+          "rawPoints": 46,
           "hitCost": 0,
           "captain": "Calvert-Lewin",
           "captainPoints": 7,
@@ -1122,7 +1122,7 @@
       "entryId": 4314776,
       "name": "Tom Pick",
       "teamName": "Wernham Hogg FC",
-      "totalPoints": 687,
+      "totalPoints": 718,
       "leagueRank": 2,
       "chargeableTransfers": 11,
       "totalTransfers": 37,
@@ -1272,12 +1272,12 @@
         },
         {
           "gw": 12,
-          "points": 0,
-          "rawPoints": 4,
+          "points": 14,
+          "rawPoints": 18,
           "hitCost": 4,
           "captain": "Evanilson",
-          "captainPoints": 0,
-          "captainTotal": 0,
+          "captainPoints": 7,
+          "captainTotal": 14,
           "captainMultiplier": 2,
           "tripleCaptain": false,
           "captainFine": 0,
@@ -1289,7 +1289,7 @@
       "entryId": 2324564,
       "name": "Rob Dawson",
       "teamName": "Squeeze My Iraolas",
-      "totalPoints": 667,
+      "totalPoints": 692,
       "leagueRank": 3,
       "chargeableTransfers": 10,
       "totalTransfers": 35,
@@ -1439,8 +1439,8 @@
         },
         {
           "gw": 12,
-          "points": 6,
-          "rawPoints": 6,
+          "points": 50,
+          "rawPoints": 50,
           "hitCost": 0,
           "captain": "Calvert-Lewin",
           "captainPoints": 7,
@@ -1456,7 +1456,7 @@
       "entryId": 1692757,
       "name": "Jack Greatorex",
       "teamName": "Jack's XI",
-      "totalPoints": 652,
+      "totalPoints": 671,
       "leagueRank": 4,
       "chargeableTransfers": 10,
       "totalTransfers": 18,
@@ -1606,8 +1606,8 @@
         },
         {
           "gw": 12,
-          "points": 2,
-          "rawPoints": 2,
+          "points": 38,
+          "rawPoints": 38,
           "hitCost": 0,
           "captain": "Calvert-Lewin",
           "captainPoints": 7,
@@ -1623,7 +1623,7 @@
       "entryId": 5801945,
       "name": "Tom Dodd",
       "teamName": "Rubber Digne Rapids",
-      "totalPoints": 645,
+      "totalPoints": 664,
       "leagueRank": 5,
       "chargeableTransfers": 3,
       "totalTransfers": 20,
@@ -1773,12 +1773,12 @@
         },
         {
           "gw": 12,
-          "points": 4,
-          "rawPoints": 4,
+          "points": 5,
+          "rawPoints": 5,
           "hitCost": 0,
           "captain": "Isak",
-          "captainPoints": 0,
-          "captainTotal": 0,
+          "captainPoints": 2,
+          "captainTotal": 4,
           "captainMultiplier": 2,
           "tripleCaptain": false,
           "captainFine": 0,
@@ -1790,7 +1790,7 @@
       "entryId": 511719,
       "name": "Mark Austerberry",
       "teamName": "Real Strugglers",
-      "totalPoints": 635,
+      "totalPoints": 659,
       "leagueRank": 6,
       "chargeableTransfers": 12,
       "totalTransfers": 35,
@@ -1940,12 +1940,12 @@
         },
         {
           "gw": 12,
-          "points": 7,
-          "rawPoints": 11,
+          "points": 29,
+          "rawPoints": 33,
           "hitCost": 4,
           "captain": "Isak",
-          "captainPoints": 0,
-          "captainTotal": 0,
+          "captainPoints": 2,
+          "captainTotal": 4,
           "captainMultiplier": 2,
           "tripleCaptain": false,
           "captainFine": 0,
@@ -1957,7 +1957,7 @@
       "entryId": 2742631,
       "name": "Lewis Hughes",
       "teamName": "You Just Got Kaned",
-      "totalPoints": 633,
+      "totalPoints": 652,
       "leagueRank": 7,
       "chargeableTransfers": 11,
       "totalTransfers": 28,
@@ -2107,8 +2107,8 @@
         },
         {
           "gw": 12,
-          "points": 6,
-          "rawPoints": 6,
+          "points": 28,
+          "rawPoints": 28,
           "hitCost": 0,
           "captain": "Palmer",
           "captainPoints": 2,
@@ -2124,7 +2124,7 @@
       "entryId": 5590560,
       "name": "Ryan Gaunt",
       "teamName": "Ryans XI",
-      "totalPoints": 574,
+      "totalPoints": 597,
       "leagueRank": 8,
       "chargeableTransfers": 14,
       "totalTransfers": 23,
@@ -2274,12 +2274,12 @@
         },
         {
           "gw": 12,
-          "points": 11,
-          "rawPoints": 11,
+          "points": 20,
+          "rawPoints": 20,
           "hitCost": 0,
           "captain": "Evanilson",
-          "captainPoints": 0,
-          "captainTotal": 0,
+          "captainPoints": 7,
+          "captainTotal": 14,
           "captainMultiplier": 2,
           "tripleCaptain": false,
           "captainFine": 0,
@@ -2291,7 +2291,7 @@
       "entryId": 2770502,
       "name": "Kyle Mckay",
       "teamName": "Beef Cherki",
-      "totalPoints": 519,
+      "totalPoints": 549,
       "leagueRank": 9,
       "chargeableTransfers": 20,
       "totalTransfers": 33,
@@ -2441,8 +2441,8 @@
         },
         {
           "gw": 12,
-          "points": 4,
-          "rawPoints": 4,
+          "points": 24,
+          "rawPoints": 24,
           "hitCost": 0,
           "captain": "Rogers",
           "captainPoints": 2,

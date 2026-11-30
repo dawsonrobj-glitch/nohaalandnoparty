@@ -102,6 +102,21 @@ button:active{opacity:.85}
 button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 
 .empty{color:var(--muted);font-size:15px;margin:4px 0 0}
+
+/* settled pots */
+details.won{border-top:1px solid var(--line)}
+details.won:first-of-type{border-top:none}
+details.won > summary.row{list-style:none;cursor:pointer;padding:11px 0;border-top:none}
+details.won > summary.row::-webkit-details-marker{display:none}
+details.won > summary.row:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.chev{flex:none;color:var(--muted);font-size:22px;line-height:1;transition:transform .15s}
+details.won[open] .chev{transform:rotate(90deg)}
+.payers{padding:0 0 10px}
+.payer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 0 6px 12px;border-left:2px solid var(--line)}
+.payer b{display:block;font-weight:600}
+.payer small{display:block;color:var(--muted);font-size:13px}
+.payer .money{font-weight:700}
+@media (prefers-reduced-motion:reduce){.chev{transition:none}}
 footer{color:var(--muted);font-size:13px;text-align:center;margin-top:26px}
 @media(min-width:560px){ .hero-figure{font-size:62px} .wrap{padding-top:32px} }
 </style>
@@ -172,28 +187,41 @@ function render(d){
       </div>`).join('')));
   }
 
-  /* settled periods */
+  const breakdown = o => [
+    o.transfers ? `${o.transfers} transfer${o.transfers === 1 ? '' : 's'} ${fmt(o.transferFees)}` : null,
+    o.captainFines ? `captain ${fmt(o.captainFines)}` : null,
+    o.haalandFines ? `Haaland ${fmt(o.haalandFines)}` : null,
+  ].filter(Boolean).join(' · ');
+
+  /* settled periods — tap one to see who paid what into that pot */
   const done = d.periods.filter(p => p.complete && p.winner);
   if (done.length){
-    out.push(card('Pots won', null,
-      done.map(p => `<div class="row">
-        <div class="who"><b>${p.winner.name}</b><small>${p.label} · ${pts(p.winner.points)} pts</small></div>
-        <div class="val num">${fmt(p.pot || 0)}</div>
-      </div>`).join('')));
+    out.push(card('Pots won', 'Tap to see who paid', done.map(p => {
+      const payers = (p.owed || []).filter(o => o.total > 0);
+      return `<details class="won">
+        <summary class="row">
+          <div class="who"><b>${p.winner.name}</b><small>${p.label} · ${pts(p.winner.points)} pts</small></div>
+          <div class="val num">${fmt(p.pot || 0)}</div>
+          <span class="chev" aria-hidden="true">›</span>
+        </summary>
+        <div class="payers">${payers.length
+          ? payers.map(o => `<div class="payer"><div><b>${o.name}</b><small>${breakdown(o)}</small></div><span class="money num">${fmt(o.total)}</span></div>`).join('')
+          : '<p class="empty">Nobody paid into this pot.</p>'}</div>
+      </details>`;
+    }).join('')));
   }
 
-  /* what everyone owes — this period only, so settled money isn't asked for twice */
-  const owedPeriod = live && live.owed ? live : null;
+  /* what everyone owes — the first unsettled period only, so settled money isn't asked for twice.
+     Not tied to `live`: right after a period closes, the next one has no points or money yet,
+     and falling back to season totals would show people debts they have already paid. */
+  const current = d.periods.find(p => !p.complete);
+  const owedPeriod = current && current.owed ? current : null;
   const owed = [...(owedPeriod ? owedPeriod.owed : d.contributions)].sort((a, b) => b.total - a.total);
   const maxOwed = Math.max(...owed.map(m => m.total), 1);
   out.push(card('What everyone owes', owedPeriod ? owedPeriod.label : 'Season total',
     owed.some(m => m.total)
       ? owed.map(m => {
-          const bits = [
-            m.transfers ? `${m.transfers} transfer${m.transfers === 1 ? '' : 's'} ${fmt(m.transferFees)}` : null,
-            m.captainFines ? `captain ${fmt(m.captainFines)}` : null,
-            m.haalandFines ? `Haaland ${fmt(m.haalandFines)}` : null,
-          ].filter(Boolean).join(' · ') || 'nothing yet';
+          const bits = breakdown(m) || 'nothing yet';
           return `<div class="row">
             <div class="who">
               <b>${m.name}${m.haalandFines ? '<span class="pill pill-ban">Haaland</span>' : ''}</b>

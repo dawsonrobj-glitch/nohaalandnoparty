@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:58:36.225Z",
+  "generatedAt": "2026-11-30T23:53:21.212Z",
   "leagueName": "No Haaland No Party",
   "currentGameweek": 12,
   "rules": {
@@ -50,7 +50,7 @@
       "entryId": 1692757,
       "name": "Jack Greatorex",
       "teamName": "Jack's XI",
-      "totalPoints": 671,
+      "totalPoints": 672,
       "leagueRank": 4,
       "chargeableTransfers": 10,
       "totalTransfers": 18
@@ -59,7 +59,7 @@
       "entryId": 5801945,
       "name": "Tom Dodd",
       "teamName": "Rubber Digne Rapids",
-      "totalPoints": 664,
+      "totalPoints": 665,
       "leagueRank": 5,
       "chargeableTransfers": 3,
       "totalTransfers": 20
@@ -102,13 +102,31 @@
     }
   ],
   "transferPot": {
-    "balance": 166,
-    "paidIn": 283,
+    "balance": 182,
+    "paidIn": 299,
     "paidOut": 117,
-    "nextPeriod": "October/November"
+    "nextPeriod": "December/January"
   },
   "mainPot": 160,
   "contributions": [
+    {
+      "entryId": 2770502,
+      "name": "Kyle Mckay",
+      "transfers": 20,
+      "transferFees": 20,
+      "captainFines": 20,
+      "haalandFines": 0,
+      "total": 40
+    },
+    {
+      "entryId": 2742631,
+      "name": "Lewis Hughes",
+      "transfers": 11,
+      "transferFees": 11,
+      "captainFines": 28,
+      "haalandFines": 0,
+      "total": 39
+    },
     {
       "entryId": 5590560,
       "name": "Ryan Gaunt",
@@ -119,20 +137,20 @@
       "total": 38
     },
     {
-      "entryId": 2770502,
-      "name": "Kyle Mckay",
-      "transfers": 20,
-      "transferFees": 20,
-      "captainFines": 16,
+      "entryId": 511719,
+      "name": "Mark Austerberry",
+      "transfers": 12,
+      "transferFees": 12,
+      "captainFines": 24,
       "haalandFines": 0,
       "total": 36
     },
     {
-      "entryId": 2742631,
-      "name": "Lewis Hughes",
-      "transfers": 11,
-      "transferFees": 11,
-      "captainFines": 24,
+      "entryId": 5801945,
+      "name": "Tom Dodd",
+      "transfers": 3,
+      "transferFees": 3,
+      "captainFines": 32,
       "haalandFines": 0,
       "total": 35
     },
@@ -144,24 +162,6 @@
       "captainFines": 20,
       "haalandFines": 0,
       "total": 32
-    },
-    {
-      "entryId": 511719,
-      "name": "Mark Austerberry",
-      "transfers": 12,
-      "transferFees": 12,
-      "captainFines": 20,
-      "haalandFines": 0,
-      "total": 32
-    },
-    {
-      "entryId": 5801945,
-      "name": "Tom Dodd",
-      "transfers": 3,
-      "transferFees": 3,
-      "captainFines": 28,
-      "haalandFines": 0,
-      "total": 31
     },
     {
       "entryId": 2324564,
@@ -360,52 +360,52 @@
         11,
         12
       ],
-      "complete": false,
+      "complete": true,
       "table": [
         {
           "entryId": 2324564,
           "name": "Rob Dawson",
-          "points": 398
+          "points": 411
         },
         {
           "entryId": 5807891,
           "name": "Luke Waddington",
-          "points": 380
+          "points": 404
         },
         {
           "entryId": 4314776,
           "name": "Tom Pick",
-          "points": 345
-        },
-        {
-          "entryId": 2742631,
-          "name": "Lewis Hughes",
-          "points": 328
+          "points": 375
         },
         {
           "entryId": 1692757,
           "name": "Jack Greatorex",
-          "points": 326
+          "points": 346
         },
         {
-          "entryId": 511719,
-          "name": "Mark Austerberry",
-          "points": 317
+          "entryId": 2742631,
+          "name": "Lewis Hughes",
+          "points": 346
         },
         {
           "entryId": 5590560,
           "name": "Ryan Gaunt",
-          "points": 317
+          "points": 340
+        },
+        {
+          "entryId": 511719,
+          "name": "Mark Austerberry",
+          "points": 339
         },
         {
           "entryId": 2770502,
           "name": "Kyle Mckay",
-          "points": 309
+          "points": 338
         },
         {
           "entryId": 5801945,
           "name": "Tom Dodd",
-          "points": 300
+          "points": 320
         }
       ],
       "owed": [
@@ -414,9 +414,18 @@
           "name": "Lewis Hughes",
           "transfers": 7,
           "transferFees": 7,
+          "captainFines": 20,
+          "haalandFines": 0,
+          "total": 27
+        },
+        {
+          "entryId": 511719,
+          "name": "Mark Austerberry",
+          "transfers": 8,
+          "transferFees": 8,
           "captainFines": 16,
           "haalandFines": 0,
-          "total": 23
+          "total": 24
         },
         {
           "entryId": 4314776,
@@ -437,17 +446,17 @@
           "total": 21
         },
         {
-          "entryId": 511719,
-          "name": "Mark Austerberry",
-          "transfers": 8,
-          "transferFees": 8,
-          "captainFines": 12,
-          "haalandFines": 0,
-          "total": 20
-        },
-        {
           "entryId": 5590560,
           "name": "Ryan Gaunt",
+          "transfers": 7,
+          "transferFees": 7,
+          "captainFines": 12,
+          "haalandFines": 0,
+          "total": 19
+        },
+        {
+          "entryId": 2770502,
+          "name": "Kyle Mckay",
           "transfers": 7,
           "transferFees": 7,
           "captainFines": 12,
@@ -464,13 +473,13 @@
           "total": 18
         },
         {
-          "entryId": 2770502,
-          "name": "Kyle Mckay",
-          "transfers": 7,
-          "transferFees": 7,
-          "captainFines": 8,
+          "entryId": 5801945,
+          "name": "Tom Dodd",
+          "transfers": 2,
+          "transferFees": 2,
+          "captainFines": 16,
           "haalandFines": 0,
-          "total": 15
+          "total": 18
         },
         {
           "entryId": 1692757,
@@ -480,19 +489,14 @@
           "captainFines": 8,
           "haalandFines": 0,
           "total": 14
-        },
-        {
-          "entryId": 5801945,
-          "name": "Tom Dodd",
-          "transfers": 2,
-          "transferFees": 2,
-          "captainFines": 12,
-          "haalandFines": 0,
-          "total": 14
         }
       ],
-      "pot": 166,
-      "winner": null
+      "pot": 182,
+      "winner": {
+        "entryId": 2324564,
+        "name": "Rob Dawson",
+        "points": 411
+      }
     },
     {
       "key": "dec_jan",
@@ -1105,8 +1109,8 @@
         },
         {
           "gw": 12,
-          "points": 46,
-          "rawPoints": 46,
+          "points": 70,
+          "rawPoints": 70,
           "hitCost": 0,
           "captain": "Calvert-Lewin",
           "captainPoints": 7,
@@ -1272,8 +1276,8 @@
         },
         {
           "gw": 12,
-          "points": 14,
-          "rawPoints": 18,
+          "points": 44,
+          "rawPoints": 48,
           "hitCost": 4,
           "captain": "Evanilson",
           "captainPoints": 7,
@@ -1439,8 +1443,8 @@
         },
         {
           "gw": 12,
-          "points": 50,
-          "rawPoints": 50,
+          "points": 63,
+          "rawPoints": 63,
           "hitCost": 0,
           "captain": "Calvert-Lewin",
           "captainPoints": 7,
@@ -1456,7 +1460,7 @@
       "entryId": 1692757,
       "name": "Jack Greatorex",
       "teamName": "Jack's XI",
-      "totalPoints": 671,
+      "totalPoints": 672,
       "leagueRank": 4,
       "chargeableTransfers": 10,
       "totalTransfers": 18,
@@ -1606,8 +1610,8 @@
         },
         {
           "gw": 12,
-          "points": 38,
-          "rawPoints": 38,
+          "points": 58,
+          "rawPoints": 58,
           "hitCost": 0,
           "captain": "Calvert-Lewin",
           "captainPoints": 7,
@@ -1623,7 +1627,7 @@
       "entryId": 5801945,
       "name": "Tom Dodd",
       "teamName": "Rubber Digne Rapids",
-      "totalPoints": 664,
+      "totalPoints": 665,
       "leagueRank": 5,
       "chargeableTransfers": 3,
       "totalTransfers": 20,
@@ -1773,15 +1777,15 @@
         },
         {
           "gw": 12,
-          "points": 5,
-          "rawPoints": 5,
+          "points": 25,
+          "rawPoints": 25,
           "hitCost": 0,
           "captain": "Isak",
           "captainPoints": 2,
           "captainTotal": 4,
           "captainMultiplier": 2,
           "tripleCaptain": false,
-          "captainFine": 0,
+          "captainFine": 4,
           "ownsHaaland": false
         }
       ]
@@ -1940,15 +1944,15 @@
         },
         {
           "gw": 12,
-          "points": 29,
-          "rawPoints": 33,
+          "points": 51,
+          "rawPoints": 55,
           "hitCost": 4,
           "captain": "Isak",
           "captainPoints": 2,
           "captainTotal": 4,
           "captainMultiplier": 2,
           "tripleCaptain": false,
-          "captainFine": 0,
+          "captainFine": 4,
           "ownsHaaland": false
         }
       ]
@@ -2107,15 +2111,15 @@
         },
         {
           "gw": 12,
-          "points": 28,
-          "rawPoints": 28,
+          "points": 46,
+          "rawPoints": 46,
           "hitCost": 0,
           "captain": "Palmer",
           "captainPoints": 2,
           "captainTotal": 4,
           "captainMultiplier": 2,
           "tripleCaptain": false,
-          "captainFine": 0,
+          "captainFine": 4,
           "ownsHaaland": false
         }
       ]
@@ -2274,8 +2278,8 @@
         },
         {
           "gw": 12,
-          "points": 20,
-          "rawPoints": 20,
+          "points": 43,
+          "rawPoints": 43,
           "hitCost": 0,
           "captain": "Evanilson",
           "captainPoints": 7,
@@ -2441,15 +2445,15 @@
         },
         {
           "gw": 12,
-          "points": 24,
-          "rawPoints": 24,
+          "points": 53,
+          "rawPoints": 53,
           "hitCost": 0,
           "captain": "Rogers",
           "captainPoints": 2,
           "captainTotal": 4,
           "captainMultiplier": 2,
           "tripleCaptain": false,
-          "captainFine": 0,
+          "captainFine": 4,
           "ownsHaaland": false
         }
       ]
@@ -3796,6 +3800,42 @@
       "type": "TRANSFER",
       "amount": 1,
       "description": "Yalcouyé → Wirtz"
+    },
+    {
+      "entryId": 5801945,
+      "manager": "Tom Dodd",
+      "gw": 12,
+      "date": "2026-11-27T18:30:00Z",
+      "type": "CAPTAIN_FINE",
+      "amount": 4,
+      "description": "Captained Isak for 4 pts"
+    },
+    {
+      "entryId": 511719,
+      "manager": "Mark Austerberry",
+      "gw": 12,
+      "date": "2026-11-27T18:30:00Z",
+      "type": "CAPTAIN_FINE",
+      "amount": 4,
+      "description": "Captained Isak for 4 pts"
+    },
+    {
+      "entryId": 2742631,
+      "manager": "Lewis Hughes",
+      "gw": 12,
+      "date": "2026-11-27T18:30:00Z",
+      "type": "CAPTAIN_FINE",
+      "amount": 4,
+      "description": "Captained Palmer for 4 pts"
+    },
+    {
+      "entryId": 2770502,
+      "manager": "Kyle Mckay",
+      "gw": 12,
+      "date": "2026-11-27T18:30:00Z",
+      "type": "CAPTAIN_FINE",
+      "amount": 4,
+      "description": "Captained Rogers for 4 pts"
     }
   ]
 }

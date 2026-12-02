@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T23:53:21.212Z",
+  "generatedAt": "2026-12-02T08:25:32.222Z",
   "leagueName": "No Haaland No Party",
-  "currentGameweek": 12,
+  "currentGameweek": 13,
   "rules": {
     "transferFee": 1,
     "captainFineThreshold": 4,
@@ -25,8 +25,8 @@
       "teamName": "Dream Team",
       "totalPoints": 725,
       "leagueRank": 1,
-      "chargeableTransfers": 12,
-      "totalTransfers": 22
+      "chargeableTransfers": 13,
+      "totalTransfers": 23
     },
     {
       "entryId": 4314776,
@@ -34,17 +34,17 @@
       "teamName": "Wernham Hogg FC",
       "totalPoints": 718,
       "leagueRank": 2,
-      "chargeableTransfers": 11,
-      "totalTransfers": 37
+      "chargeableTransfers": 12,
+      "totalTransfers": 38
     },
     {
       "entryId": 2324564,
       "name": "Rob Dawson",
       "teamName": "Squeeze My Iraolas",
-      "totalPoints": 692,
+      "totalPoints": 693,
       "leagueRank": 3,
-      "chargeableTransfers": 10,
-      "totalTransfers": 35
+      "chargeableTransfers": 11,
+      "totalTransfers": 36
     },
     {
       "entryId": 1692757,
@@ -52,8 +52,8 @@
       "teamName": "Jack's XI",
       "totalPoints": 672,
       "leagueRank": 4,
-      "chargeableTransfers": 10,
-      "totalTransfers": 18
+      "chargeableTransfers": 12,
+      "totalTransfers": 20
     },
     {
       "entryId": 5801945,
@@ -70,8 +70,8 @@
       "teamName": "Real Strugglers",
       "totalPoints": 659,
       "leagueRank": 6,
-      "chargeableTransfers": 12,
-      "totalTransfers": 35
+      "chargeableTransfers": 13,
+      "totalTransfers": 36
     },
     {
       "entryId": 2742631,
@@ -88,22 +88,22 @@
       "teamName": "Ryans XI",
       "totalPoints": 597,
       "leagueRank": 8,
-      "chargeableTransfers": 14,
-      "totalTransfers": 23
+      "chargeableTransfers": 15,
+      "totalTransfers": 24
     },
     {
       "entryId": 2770502,
       "name": "Kyle Mckay",
       "teamName": "Beef Cherki",
-      "totalPoints": 549,
+      "totalPoints": 541,
       "leagueRank": 9,
-      "chargeableTransfers": 20,
-      "totalTransfers": 33
+      "chargeableTransfers": 23,
+      "totalTransfers": 36
     }
   ],
   "transferPot": {
-    "balance": 182,
-    "paidIn": 299,
+    "balance": 192,
+    "paidIn": 309,
     "paidOut": 117,
     "nextPeriod": "December/January"
   },
@@ -112,11 +112,11 @@
     {
       "entryId": 2770502,
       "name": "Kyle Mckay",
-      "transfers": 20,
-      "transferFees": 20,
+      "transfers": 23,
+      "transferFees": 23,
       "captainFines": 20,
       "haalandFines": 0,
-      "total": 40
+      "total": 43
     },
     {
       "entryId": 2742631,
@@ -130,20 +130,20 @@
     {
       "entryId": 5590560,
       "name": "Ryan Gaunt",
-      "transfers": 14,
-      "transferFees": 14,
+      "transfers": 15,
+      "transferFees": 15,
       "captainFines": 24,
       "haalandFines": 0,
-      "total": 38
+      "total": 39
     },
     {
       "entryId": 511719,
       "name": "Mark Austerberry",
-      "transfers": 12,
-      "transferFees": 12,
+      "transfers": 13,
+      "transferFees": 13,
       "captainFines": 24,
       "haalandFines": 0,
-      "total": 36
+      "total": 37
     },
     {
       "entryId": 5801945,
@@ -157,38 +157,38 @@
     {
       "entryId": 5807891,
       "name": "Luke Waddington",
-      "transfers": 12,
-      "transferFees": 12,
+      "transfers": 13,
+      "transferFees": 13,
       "captainFines": 20,
       "haalandFines": 0,
-      "total": 32
+      "total": 33
     },
     {
       "entryId": 2324564,
       "name": "Rob Dawson",
-      "transfers": 10,
-      "transferFees": 10,
+      "transfers": 11,
+      "transferFees": 11,
       "captainFines": 20,
       "haalandFines": 0,
-      "total": 30
+      "total": 31
     },
     {
       "entryId": 4314776,
       "name": "Tom Pick",
-      "transfers": 11,
-      "transferFees": 11,
+      "transfers": 12,
+      "transferFees": 12,
       "captainFines": 16,
       "haalandFines": 0,
-      "total": 27
+      "total": 28
     },
     {
       "entryId": 1692757,
       "name": "Jack Greatorex",
-      "transfers": 10,
-      "transferFees": 10,
+      "transfers": 12,
+      "transferFees": 12,
       "captainFines": 12,
       "haalandFines": 0,
-      "total": 22
+      "total": 24
     }
   ],
   "periods": [
@@ -521,6 +521,11 @@
       "complete": false,
       "table": [
         {
+          "entryId": 2324564,
+          "name": "Rob Dawson",
+          "points": 1
+        },
+        {
           "entryId": 5807891,
           "name": "Luke Waddington",
           "points": 0
@@ -528,11 +533,6 @@
         {
           "entryId": 4314776,
           "name": "Tom Pick",
-          "points": 0
-        },
-        {
-          "entryId": 2324564,
-          "name": "Rob Dawson",
           "points": 0
         },
         {
@@ -563,58 +563,76 @@
         {
           "entryId": 2770502,
           "name": "Kyle Mckay",
-          "points": 0
+          "points": -8
         }
       ],
       "owed": [
         {
-          "entryId": 5807891,
-          "name": "Luke Waddington",
-          "transfers": 0,
-          "transferFees": 0,
+          "entryId": 2770502,
+          "name": "Kyle Mckay",
+          "transfers": 3,
+          "transferFees": 3,
           "captainFines": 0,
           "haalandFines": 0,
-          "total": 0
-        },
-        {
-          "entryId": 4314776,
-          "name": "Tom Pick",
-          "transfers": 0,
-          "transferFees": 0,
-          "captainFines": 0,
-          "haalandFines": 0,
-          "total": 0
-        },
-        {
-          "entryId": 2324564,
-          "name": "Rob Dawson",
-          "transfers": 0,
-          "transferFees": 0,
-          "captainFines": 0,
-          "haalandFines": 0,
-          "total": 0
+          "total": 3
         },
         {
           "entryId": 1692757,
           "name": "Jack Greatorex",
-          "transfers": 0,
-          "transferFees": 0,
+          "transfers": 2,
+          "transferFees": 2,
           "captainFines": 0,
           "haalandFines": 0,
-          "total": 0
+          "total": 2
         },
         {
-          "entryId": 5801945,
-          "name": "Tom Dodd",
-          "transfers": 0,
-          "transferFees": 0,
+          "entryId": 5807891,
+          "name": "Luke Waddington",
+          "transfers": 1,
+          "transferFees": 1,
           "captainFines": 0,
           "haalandFines": 0,
-          "total": 0
+          "total": 1
+        },
+        {
+          "entryId": 4314776,
+          "name": "Tom Pick",
+          "transfers": 1,
+          "transferFees": 1,
+          "captainFines": 0,
+          "haalandFines": 0,
+          "total": 1
+        },
+        {
+          "entryId": 2324564,
+          "name": "Rob Dawson",
+          "transfers": 1,
+          "transferFees": 1,
+          "captainFines": 0,
+          "haalandFines": 0,
+          "total": 1
         },
         {
           "entryId": 511719,
           "name": "Mark Austerberry",
+          "transfers": 1,
+          "transferFees": 1,
+          "captainFines": 0,
+          "haalandFines": 0,
+          "total": 1
+        },
+        {
+          "entryId": 5590560,
+          "name": "Ryan Gaunt",
+          "transfers": 1,
+          "transferFees": 1,
+          "captainFines": 0,
+          "haalandFines": 0,
+          "total": 1
+        },
+        {
+          "entryId": 5801945,
+          "name": "Tom Dodd",
           "transfers": 0,
           "transferFees": 0,
           "captainFines": 0,
@@ -629,27 +647,9 @@
           "captainFines": 0,
           "haalandFines": 0,
           "total": 0
-        },
-        {
-          "entryId": 5590560,
-          "name": "Ryan Gaunt",
-          "transfers": 0,
-          "transferFees": 0,
-          "captainFines": 0,
-          "haalandFines": 0,
-          "total": 0
-        },
-        {
-          "entryId": 2770502,
-          "name": "Kyle Mckay",
-          "transfers": 0,
-          "transferFees": 0,
-          "captainFines": 0,
-          "haalandFines": 0,
-          "total": 0
         }
       ],
-      "pot": 0,
+      "pot": 10,
       "winner": null
     },
     {
@@ -961,8 +961,8 @@
       "teamName": "Dream Team",
       "totalPoints": 725,
       "leagueRank": 1,
-      "chargeableTransfers": 12,
-      "totalTransfers": 22,
+      "chargeableTransfers": 13,
+      "totalTransfers": 23,
       "gameweeks": [
         {
           "gw": 1,
@@ -1119,6 +1119,19 @@
           "tripleCaptain": true,
           "captainFine": 0,
           "ownsHaaland": false
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "rawPoints": 0,
+          "hitCost": 0,
+          "captain": "Isak",
+          "captainPoints": 0,
+          "captainTotal": 0,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
         }
       ]
     },
@@ -1128,8 +1141,8 @@
       "teamName": "Wernham Hogg FC",
       "totalPoints": 718,
       "leagueRank": 2,
-      "chargeableTransfers": 11,
-      "totalTransfers": 37,
+      "chargeableTransfers": 12,
+      "totalTransfers": 38,
       "gameweeks": [
         {
           "gw": 1,
@@ -1286,6 +1299,19 @@
           "tripleCaptain": false,
           "captainFine": 0,
           "ownsHaaland": false
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "rawPoints": 0,
+          "hitCost": 0,
+          "captain": "Isak",
+          "captainPoints": 0,
+          "captainTotal": 0,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
         }
       ]
     },
@@ -1293,10 +1319,10 @@
       "entryId": 2324564,
       "name": "Rob Dawson",
       "teamName": "Squeeze My Iraolas",
-      "totalPoints": 692,
+      "totalPoints": 693,
       "leagueRank": 3,
-      "chargeableTransfers": 10,
-      "totalTransfers": 35,
+      "chargeableTransfers": 11,
+      "totalTransfers": 36,
       "gameweeks": [
         {
           "gw": 1,
@@ -1453,6 +1479,19 @@
           "tripleCaptain": false,
           "captainFine": 0,
           "ownsHaaland": false
+        },
+        {
+          "gw": 13,
+          "points": 1,
+          "rawPoints": 1,
+          "hitCost": 0,
+          "captain": "Isak",
+          "captainPoints": 0,
+          "captainTotal": 0,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
         }
       ]
     },
@@ -1462,8 +1501,8 @@
       "teamName": "Jack's XI",
       "totalPoints": 672,
       "leagueRank": 4,
-      "chargeableTransfers": 10,
-      "totalTransfers": 18,
+      "chargeableTransfers": 12,
+      "totalTransfers": 20,
       "gameweeks": [
         {
           "gw": 1,
@@ -1618,6 +1657,19 @@
           "captainTotal": 21,
           "captainMultiplier": 3,
           "tripleCaptain": true,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "rawPoints": 0,
+          "hitCost": 0,
+          "captain": "Rogers",
+          "captainPoints": 0,
+          "captainTotal": 0,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
           "captainFine": 0,
           "ownsHaaland": false
         }
@@ -1787,6 +1839,19 @@
           "tripleCaptain": false,
           "captainFine": 4,
           "ownsHaaland": false
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "rawPoints": 0,
+          "hitCost": 0,
+          "captain": "Isak",
+          "captainPoints": 0,
+          "captainTotal": 0,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
         }
       ]
     },
@@ -1796,8 +1861,8 @@
       "teamName": "Real Strugglers",
       "totalPoints": 659,
       "leagueRank": 6,
-      "chargeableTransfers": 12,
-      "totalTransfers": 35,
+      "chargeableTransfers": 13,
+      "totalTransfers": 36,
       "gameweeks": [
         {
           "gw": 1,
@@ -1953,6 +2018,19 @@
           "captainMultiplier": 2,
           "tripleCaptain": false,
           "captainFine": 4,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "rawPoints": 0,
+          "hitCost": 0,
+          "captain": "Wirtz",
+          "captainPoints": 0,
+          "captainTotal": 0,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
           "ownsHaaland": false
         }
       ]
@@ -2121,6 +2199,19 @@
           "tripleCaptain": false,
           "captainFine": 4,
           "ownsHaaland": false
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "rawPoints": 0,
+          "hitCost": 0,
+          "captain": "Palmer",
+          "captainPoints": 0,
+          "captainTotal": 0,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
         }
       ]
     },
@@ -2130,8 +2221,8 @@
       "teamName": "Ryans XI",
       "totalPoints": 597,
       "leagueRank": 8,
-      "chargeableTransfers": 14,
-      "totalTransfers": 23,
+      "chargeableTransfers": 15,
+      "totalTransfers": 24,
       "gameweeks": [
         {
           "gw": 1,
@@ -2288,6 +2379,19 @@
           "tripleCaptain": false,
           "captainFine": 0,
           "ownsHaaland": false
+        },
+        {
+          "gw": 13,
+          "points": 0,
+          "rawPoints": 0,
+          "hitCost": 0,
+          "captain": "Neto",
+          "captainPoints": 0,
+          "captainTotal": 0,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
         }
       ]
     },
@@ -2295,10 +2399,10 @@
       "entryId": 2770502,
       "name": "Kyle Mckay",
       "teamName": "Beef Cherki",
-      "totalPoints": 549,
+      "totalPoints": 541,
       "leagueRank": 9,
-      "chargeableTransfers": 20,
-      "totalTransfers": 33,
+      "chargeableTransfers": 23,
+      "totalTransfers": 36,
       "gameweeks": [
         {
           "gw": 1,
@@ -2454,6 +2558,19 @@
           "captainMultiplier": 2,
           "tripleCaptain": false,
           "captainFine": 4,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 13,
+          "points": -8,
+          "rawPoints": 0,
+          "hitCost": 8,
+          "captain": "Rogers",
+          "captainPoints": 0,
+          "captainTotal": 0,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
           "ownsHaaland": false
         }
       ]
@@ -3836,6 +3953,96 @@
       "type": "CAPTAIN_FINE",
       "amount": 4,
       "description": "Captained Rogers for 4 pts"
+    },
+    {
+      "entryId": 1692757,
+      "manager": "Jack Greatorex",
+      "gw": 13,
+      "date": "2026-11-28T17:20:04.248281Z",
+      "type": "TRANSFER",
+      "amount": 1,
+      "description": "Barcola → Wirtz"
+    },
+    {
+      "entryId": 1692757,
+      "manager": "Jack Greatorex",
+      "gw": 13,
+      "date": "2026-11-29T17:39:00.338813Z",
+      "type": "TRANSFER",
+      "amount": 1,
+      "description": "Rice → Tavernier"
+    },
+    {
+      "entryId": 2324564,
+      "manager": "Rob Dawson",
+      "gw": 13,
+      "date": "2026-11-29T20:39:12.401665Z",
+      "type": "TRANSFER",
+      "amount": 1,
+      "description": "Ødegaard → Barnes"
+    },
+    {
+      "entryId": 5590560,
+      "manager": "Ryan Gaunt",
+      "gw": 13,
+      "date": "2026-11-30T13:21:53.642454Z",
+      "type": "TRANSFER",
+      "amount": 1,
+      "description": "van Ewijk → Jacquet"
+    },
+    {
+      "entryId": 511719,
+      "manager": "Mark Austerberry",
+      "gw": 13,
+      "date": "2026-11-30T18:44:59.229321Z",
+      "type": "TRANSFER",
+      "amount": 1,
+      "description": "Cunha → Barnes"
+    },
+    {
+      "entryId": 4314776,
+      "manager": "Tom Pick",
+      "gw": 13,
+      "date": "2026-11-30T22:02:32.181191Z",
+      "type": "TRANSFER",
+      "amount": 1,
+      "description": "Gomez → Barnes"
+    },
+    {
+      "entryId": 5807891,
+      "manager": "Luke Waddington",
+      "gw": 13,
+      "date": "2026-12-01T12:45:33.038882Z",
+      "type": "TRANSFER",
+      "amount": 1,
+      "description": "Calafiori → Van Hecke"
+    },
+    {
+      "entryId": 2770502,
+      "manager": "Kyle Mckay",
+      "gw": 13,
+      "date": "2026-12-01T13:52:26.097968Z",
+      "type": "TRANSFER",
+      "amount": 1,
+      "description": "Schade → Wirtz"
+    },
+    {
+      "entryId": 2770502,
+      "manager": "Kyle Mckay",
+      "gw": 13,
+      "date": "2026-12-01T13:52:26.101689Z",
+      "type": "TRANSFER",
+      "amount": 1,
+      "description": "Vuskovic → Van Hecke"
+    },
+    {
+      "entryId": 2770502,
+      "manager": "Kyle Mckay",
+      "gw": 13,
+      "date": "2026-12-01T13:52:26.101482Z",
+      "type": "TRANSFER",
+      "amount": 1,
+      "description": "Kostoulas → Emegha"
     }
   ]
 }

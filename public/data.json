@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T08:25:32.222Z",
+  "generatedAt": "2026-12-03T13:04:11.829Z",
   "leagueName": "No Haaland No Party",
   "currentGameweek": 13,
   "rules": {
@@ -20,38 +20,47 @@
   },
   "standings": [
     {
-      "entryId": 5807891,
-      "name": "Luke Waddington",
-      "teamName": "Dream Team",
-      "totalPoints": 725,
-      "leagueRank": 1,
-      "chargeableTransfers": 13,
-      "totalTransfers": 23
-    },
-    {
       "entryId": 4314776,
       "name": "Tom Pick",
       "teamName": "Wernham Hogg FC",
-      "totalPoints": 718,
-      "leagueRank": 2,
+      "totalPoints": 769,
+      "leagueRank": 1,
       "chargeableTransfers": 12,
       "totalTransfers": 38
+    },
+    {
+      "entryId": 5807891,
+      "name": "Luke Waddington",
+      "teamName": "Dream Team",
+      "totalPoints": 764,
+      "leagueRank": 2,
+      "chargeableTransfers": 13,
+      "totalTransfers": 23
     },
     {
       "entryId": 2324564,
       "name": "Rob Dawson",
       "teamName": "Squeeze My Iraolas",
-      "totalPoints": 693,
+      "totalPoints": 730,
       "leagueRank": 3,
       "chargeableTransfers": 11,
+      "totalTransfers": 36
+    },
+    {
+      "entryId": 511719,
+      "name": "Mark Austerberry",
+      "teamName": "Real Strugglers",
+      "totalPoints": 718,
+      "leagueRank": 4,
+      "chargeableTransfers": 13,
       "totalTransfers": 36
     },
     {
       "entryId": 1692757,
       "name": "Jack Greatorex",
       "teamName": "Jack's XI",
-      "totalPoints": 672,
-      "leagueRank": 4,
+      "totalPoints": 702,
+      "leagueRank": 5,
       "chargeableTransfers": 12,
       "totalTransfers": 20
     },
@@ -59,25 +68,16 @@
       "entryId": 5801945,
       "name": "Tom Dodd",
       "teamName": "Rubber Digne Rapids",
-      "totalPoints": 665,
-      "leagueRank": 5,
+      "totalPoints": 696,
+      "leagueRank": 6,
       "chargeableTransfers": 3,
       "totalTransfers": 20
-    },
-    {
-      "entryId": 511719,
-      "name": "Mark Austerberry",
-      "teamName": "Real Strugglers",
-      "totalPoints": 659,
-      "leagueRank": 6,
-      "chargeableTransfers": 13,
-      "totalTransfers": 36
     },
     {
       "entryId": 2742631,
       "name": "Lewis Hughes",
       "teamName": "You Just Got Kaned",
-      "totalPoints": 652,
+      "totalPoints": 689,
       "leagueRank": 7,
       "chargeableTransfers": 11,
       "totalTransfers": 28
@@ -86,7 +86,7 @@
       "entryId": 5590560,
       "name": "Ryan Gaunt",
       "teamName": "Ryans XI",
-      "totalPoints": 597,
+      "totalPoints": 640,
       "leagueRank": 8,
       "chargeableTransfers": 15,
       "totalTransfers": 24
@@ -95,7 +95,7 @@
       "entryId": 2770502,
       "name": "Kyle Mckay",
       "teamName": "Beef Cherki",
-      "totalPoints": 541,
+      "totalPoints": 575,
       "leagueRank": 9,
       "chargeableTransfers": 23,
       "totalTransfers": 36
@@ -521,49 +521,49 @@
       "complete": false,
       "table": [
         {
-          "entryId": 2324564,
-          "name": "Rob Dawson",
-          "points": 1
-        },
-        {
-          "entryId": 5807891,
-          "name": "Luke Waddington",
-          "points": 0
+          "entryId": 511719,
+          "name": "Mark Austerberry",
+          "points": 59
         },
         {
           "entryId": 4314776,
           "name": "Tom Pick",
-          "points": 0
-        },
-        {
-          "entryId": 1692757,
-          "name": "Jack Greatorex",
-          "points": 0
-        },
-        {
-          "entryId": 5801945,
-          "name": "Tom Dodd",
-          "points": 0
-        },
-        {
-          "entryId": 511719,
-          "name": "Mark Austerberry",
-          "points": 0
-        },
-        {
-          "entryId": 2742631,
-          "name": "Lewis Hughes",
-          "points": 0
+          "points": 52
         },
         {
           "entryId": 5590560,
           "name": "Ryan Gaunt",
-          "points": 0
+          "points": 40
+        },
+        {
+          "entryId": 5807891,
+          "name": "Luke Waddington",
+          "points": 39
+        },
+        {
+          "entryId": 2324564,
+          "name": "Rob Dawson",
+          "points": 39
+        },
+        {
+          "entryId": 2742631,
+          "name": "Lewis Hughes",
+          "points": 39
+        },
+        {
+          "entryId": 5801945,
+          "name": "Tom Dodd",
+          "points": 32
+        },
+        {
+          "entryId": 1692757,
+          "name": "Jack Greatorex",
+          "points": 30
         },
         {
           "entryId": 2770502,
           "name": "Kyle Mckay",
-          "points": -8
+          "points": 27
         }
       ],
       "owed": [
@@ -586,8 +586,8 @@
           "total": 2
         },
         {
-          "entryId": 5807891,
-          "name": "Luke Waddington",
+          "entryId": 4314776,
+          "name": "Tom Pick",
           "transfers": 1,
           "transferFees": 1,
           "captainFines": 0,
@@ -595,8 +595,8 @@
           "total": 1
         },
         {
-          "entryId": 4314776,
-          "name": "Tom Pick",
+          "entryId": 5807891,
+          "name": "Luke Waddington",
           "transfers": 1,
           "transferFees": 1,
           "captainFines": 0,
@@ -671,18 +671,23 @@
       "complete": false,
       "table": [
         {
-          "entryId": 5807891,
-          "name": "Luke Waddington",
-          "points": 0
-        },
-        {
           "entryId": 4314776,
           "name": "Tom Pick",
           "points": 0
         },
         {
+          "entryId": 5807891,
+          "name": "Luke Waddington",
+          "points": 0
+        },
+        {
           "entryId": 2324564,
           "name": "Rob Dawson",
+          "points": 0
+        },
+        {
+          "entryId": 511719,
+          "name": "Mark Austerberry",
           "points": 0
         },
         {
@@ -693,11 +698,6 @@
         {
           "entryId": 5801945,
           "name": "Tom Dodd",
-          "points": 0
-        },
-        {
-          "entryId": 511719,
-          "name": "Mark Austerberry",
           "points": 0
         },
         {
@@ -718,15 +718,6 @@
       ],
       "owed": [
         {
-          "entryId": 5807891,
-          "name": "Luke Waddington",
-          "transfers": 0,
-          "transferFees": 0,
-          "captainFines": 0,
-          "haalandFines": 0,
-          "total": 0
-        },
-        {
           "entryId": 4314776,
           "name": "Tom Pick",
           "transfers": 0,
@@ -736,8 +727,26 @@
           "total": 0
         },
         {
+          "entryId": 5807891,
+          "name": "Luke Waddington",
+          "transfers": 0,
+          "transferFees": 0,
+          "captainFines": 0,
+          "haalandFines": 0,
+          "total": 0
+        },
+        {
           "entryId": 2324564,
           "name": "Rob Dawson",
+          "transfers": 0,
+          "transferFees": 0,
+          "captainFines": 0,
+          "haalandFines": 0,
+          "total": 0
+        },
+        {
+          "entryId": 511719,
+          "name": "Mark Austerberry",
           "transfers": 0,
           "transferFees": 0,
           "captainFines": 0,
@@ -756,15 +765,6 @@
         {
           "entryId": 5801945,
           "name": "Tom Dodd",
-          "transfers": 0,
-          "transferFees": 0,
-          "captainFines": 0,
-          "haalandFines": 0,
-          "total": 0
-        },
-        {
-          "entryId": 511719,
-          "name": "Mark Austerberry",
           "transfers": 0,
           "transferFees": 0,
           "captainFines": 0,
@@ -822,18 +822,23 @@
       "complete": false,
       "table": [
         {
-          "entryId": 5807891,
-          "name": "Luke Waddington",
-          "points": 0
-        },
-        {
           "entryId": 4314776,
           "name": "Tom Pick",
           "points": 0
         },
         {
+          "entryId": 5807891,
+          "name": "Luke Waddington",
+          "points": 0
+        },
+        {
           "entryId": 2324564,
           "name": "Rob Dawson",
+          "points": 0
+        },
+        {
+          "entryId": 511719,
+          "name": "Mark Austerberry",
           "points": 0
         },
         {
@@ -844,11 +849,6 @@
         {
           "entryId": 5801945,
           "name": "Tom Dodd",
-          "points": 0
-        },
-        {
-          "entryId": 511719,
-          "name": "Mark Austerberry",
           "points": 0
         },
         {
@@ -869,15 +869,6 @@
       ],
       "owed": [
         {
-          "entryId": 5807891,
-          "name": "Luke Waddington",
-          "transfers": 0,
-          "transferFees": 0,
-          "captainFines": 0,
-          "haalandFines": 0,
-          "total": 0
-        },
-        {
           "entryId": 4314776,
           "name": "Tom Pick",
           "transfers": 0,
@@ -887,8 +878,26 @@
           "total": 0
         },
         {
+          "entryId": 5807891,
+          "name": "Luke Waddington",
+          "transfers": 0,
+          "transferFees": 0,
+          "captainFines": 0,
+          "haalandFines": 0,
+          "total": 0
+        },
+        {
           "entryId": 2324564,
           "name": "Rob Dawson",
+          "transfers": 0,
+          "transferFees": 0,
+          "captainFines": 0,
+          "haalandFines": 0,
+          "total": 0
+        },
+        {
+          "entryId": 511719,
+          "name": "Mark Austerberry",
           "transfers": 0,
           "transferFees": 0,
           "captainFines": 0,
@@ -907,15 +916,6 @@
         {
           "entryId": 5801945,
           "name": "Tom Dodd",
-          "transfers": 0,
-          "transferFees": 0,
-          "captainFines": 0,
-          "haalandFines": 0,
-          "total": 0
-        },
-        {
-          "entryId": 511719,
-          "name": "Mark Austerberry",
           "transfers": 0,
           "transferFees": 0,
           "captainFines": 0,
@@ -956,191 +956,11 @@
   ],
   "managers": [
     {
-      "entryId": 5807891,
-      "name": "Luke Waddington",
-      "teamName": "Dream Team",
-      "totalPoints": 725,
-      "leagueRank": 1,
-      "chargeableTransfers": 13,
-      "totalTransfers": 23,
-      "gameweeks": [
-        {
-          "gw": 1,
-          "points": 50,
-          "rawPoints": 50,
-          "hitCost": 0,
-          "captain": "B.Fernandes",
-          "captainPoints": 2,
-          "captainTotal": 4,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 4,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 2,
-          "points": 104,
-          "rawPoints": 104,
-          "hitCost": 0,
-          "captain": "B.Fernandes",
-          "captainPoints": 23,
-          "captainTotal": 46,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 3,
-          "points": 45,
-          "rawPoints": 45,
-          "hitCost": 0,
-          "captain": "Semenyo",
-          "captainPoints": 6,
-          "captainTotal": 12,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 4,
-          "points": 76,
-          "rawPoints": 76,
-          "hitCost": 0,
-          "captain": "Palmer",
-          "captainPoints": 5,
-          "captainTotal": 10,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 5,
-          "points": 46,
-          "rawPoints": 46,
-          "hitCost": 0,
-          "captain": "Gibbs-White",
-          "captainPoints": 2,
-          "captainTotal": 4,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 4,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 6,
-          "points": 82,
-          "rawPoints": 82,
-          "hitCost": 0,
-          "captain": "João Pedro",
-          "captainPoints": 12,
-          "captainTotal": 24,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 7,
-          "points": 52,
-          "rawPoints": 56,
-          "hitCost": 4,
-          "captain": "João Pedro",
-          "captainPoints": 2,
-          "captainTotal": 4,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 4,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 8,
-          "points": 35,
-          "rawPoints": 35,
-          "hitCost": 0,
-          "captain": "Gibbs-White",
-          "captainPoints": 2,
-          "captainTotal": 4,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 4,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 9,
-          "points": 65,
-          "rawPoints": 65,
-          "hitCost": 0,
-          "captain": "N.Jackson",
-          "captainPoints": 9,
-          "captainTotal": 18,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 10,
-          "points": 64,
-          "rawPoints": 68,
-          "hitCost": 4,
-          "captain": "Isak",
-          "captainPoints": 8,
-          "captainTotal": 16,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 11,
-          "points": 36,
-          "rawPoints": 36,
-          "hitCost": 0,
-          "captain": "N.Jackson",
-          "captainPoints": 2,
-          "captainTotal": 4,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 4,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 12,
-          "points": 70,
-          "rawPoints": 70,
-          "hitCost": 0,
-          "captain": "Calvert-Lewin",
-          "captainPoints": 7,
-          "captainTotal": 21,
-          "captainMultiplier": 3,
-          "tripleCaptain": true,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 13,
-          "points": 0,
-          "rawPoints": 0,
-          "hitCost": 0,
-          "captain": "Isak",
-          "captainPoints": 0,
-          "captainTotal": 0,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        }
-      ]
-    },
-    {
       "entryId": 4314776,
       "name": "Tom Pick",
       "teamName": "Wernham Hogg FC",
-      "totalPoints": 718,
-      "leagueRank": 2,
+      "totalPoints": 769,
+      "leagueRank": 1,
       "chargeableTransfers": 12,
       "totalTransfers": 38,
       "gameweeks": [
@@ -1302,12 +1122,192 @@
         },
         {
           "gw": 13,
-          "points": 0,
-          "rawPoints": 0,
+          "points": 52,
+          "rawPoints": 52,
           "hitCost": 0,
           "captain": "Isak",
-          "captainPoints": 0,
-          "captainTotal": 0,
+          "captainPoints": 2,
+          "captainTotal": 4,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        }
+      ]
+    },
+    {
+      "entryId": 5807891,
+      "name": "Luke Waddington",
+      "teamName": "Dream Team",
+      "totalPoints": 764,
+      "leagueRank": 2,
+      "chargeableTransfers": 13,
+      "totalTransfers": 23,
+      "gameweeks": [
+        {
+          "gw": 1,
+          "points": 50,
+          "rawPoints": 50,
+          "hitCost": 0,
+          "captain": "B.Fernandes",
+          "captainPoints": 2,
+          "captainTotal": 4,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 4,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 2,
+          "points": 104,
+          "rawPoints": 104,
+          "hitCost": 0,
+          "captain": "B.Fernandes",
+          "captainPoints": 23,
+          "captainTotal": 46,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 3,
+          "points": 45,
+          "rawPoints": 45,
+          "hitCost": 0,
+          "captain": "Semenyo",
+          "captainPoints": 6,
+          "captainTotal": 12,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 4,
+          "points": 76,
+          "rawPoints": 76,
+          "hitCost": 0,
+          "captain": "Palmer",
+          "captainPoints": 5,
+          "captainTotal": 10,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 5,
+          "points": 46,
+          "rawPoints": 46,
+          "hitCost": 0,
+          "captain": "Gibbs-White",
+          "captainPoints": 2,
+          "captainTotal": 4,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 4,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 6,
+          "points": 82,
+          "rawPoints": 82,
+          "hitCost": 0,
+          "captain": "João Pedro",
+          "captainPoints": 12,
+          "captainTotal": 24,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 7,
+          "points": 52,
+          "rawPoints": 56,
+          "hitCost": 4,
+          "captain": "João Pedro",
+          "captainPoints": 2,
+          "captainTotal": 4,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 4,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 8,
+          "points": 35,
+          "rawPoints": 35,
+          "hitCost": 0,
+          "captain": "Gibbs-White",
+          "captainPoints": 2,
+          "captainTotal": 4,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 4,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 9,
+          "points": 65,
+          "rawPoints": 65,
+          "hitCost": 0,
+          "captain": "N.Jackson",
+          "captainPoints": 9,
+          "captainTotal": 18,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 10,
+          "points": 64,
+          "rawPoints": 68,
+          "hitCost": 4,
+          "captain": "Isak",
+          "captainPoints": 8,
+          "captainTotal": 16,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 11,
+          "points": 36,
+          "rawPoints": 36,
+          "hitCost": 0,
+          "captain": "N.Jackson",
+          "captainPoints": 2,
+          "captainTotal": 4,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 4,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 12,
+          "points": 70,
+          "rawPoints": 70,
+          "hitCost": 0,
+          "captain": "Calvert-Lewin",
+          "captainPoints": 7,
+          "captainTotal": 21,
+          "captainMultiplier": 3,
+          "tripleCaptain": true,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 13,
+          "points": 39,
+          "rawPoints": 39,
+          "hitCost": 0,
+          "captain": "Isak",
+          "captainPoints": 2,
+          "captainTotal": 4,
           "captainMultiplier": 2,
           "tripleCaptain": false,
           "captainFine": 0,
@@ -1319,7 +1319,7 @@
       "entryId": 2324564,
       "name": "Rob Dawson",
       "teamName": "Squeeze My Iraolas",
-      "totalPoints": 693,
+      "totalPoints": 730,
       "leagueRank": 3,
       "chargeableTransfers": 11,
       "totalTransfers": 36,
@@ -1482,372 +1482,12 @@
         },
         {
           "gw": 13,
-          "points": 1,
-          "rawPoints": 1,
-          "hitCost": 0,
-          "captain": "Isak",
-          "captainPoints": 0,
-          "captainTotal": 0,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        }
-      ]
-    },
-    {
-      "entryId": 1692757,
-      "name": "Jack Greatorex",
-      "teamName": "Jack's XI",
-      "totalPoints": 672,
-      "leagueRank": 4,
-      "chargeableTransfers": 12,
-      "totalTransfers": 20,
-      "gameweeks": [
-        {
-          "gw": 1,
-          "points": 71,
-          "rawPoints": 71,
-          "hitCost": 0,
-          "captain": "Kelleher",
-          "captainPoints": 7,
-          "captainTotal": 14,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 2,
-          "points": 76,
-          "rawPoints": 84,
-          "hitCost": 8,
-          "captain": "B.Fernandes",
-          "captainPoints": 23,
-          "captainTotal": 46,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 3,
-          "points": 46,
-          "rawPoints": 46,
-          "hitCost": 0,
-          "captain": "Semenyo",
-          "captainPoints": 6,
-          "captainTotal": 12,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 4,
-          "points": 67,
-          "rawPoints": 67,
-          "hitCost": 0,
-          "captain": "João Pedro",
-          "captainPoints": 12,
-          "captainTotal": 24,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 5,
-          "points": 66,
-          "rawPoints": 66,
-          "hitCost": 0,
-          "captain": "Calvert-Lewin",
-          "captainPoints": 2,
-          "captainTotal": 4,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 4,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 6,
-          "points": 39,
-          "rawPoints": 39,
-          "hitCost": 0,
-          "captain": "B.Fernandes",
-          "captainPoints": 1,
-          "captainTotal": 2,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 4,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 7,
-          "points": 39,
-          "rawPoints": 39,
-          "hitCost": 0,
-          "captain": "João Pedro",
-          "captainPoints": 2,
-          "captainTotal": 4,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 4,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 8,
-          "points": 26,
-          "rawPoints": 26,
-          "hitCost": 0,
-          "captain": "Ødegaard",
-          "captainPoints": 3,
-          "captainTotal": 6,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 9,
-          "points": 46,
-          "rawPoints": 46,
-          "hitCost": 0,
-          "captain": "Ødegaard",
-          "captainPoints": 3,
-          "captainTotal": 6,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 10,
-          "points": 99,
-          "rawPoints": 99,
-          "hitCost": 0,
-          "captain": "Isak",
-          "captainPoints": 8,
-          "captainTotal": 16,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 11,
           "points": 39,
           "rawPoints": 39,
           "hitCost": 0,
           "captain": "Isak",
-          "captainPoints": 5,
-          "captainTotal": 10,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 12,
-          "points": 58,
-          "rawPoints": 58,
-          "hitCost": 0,
-          "captain": "Calvert-Lewin",
-          "captainPoints": 7,
-          "captainTotal": 21,
-          "captainMultiplier": 3,
-          "tripleCaptain": true,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 13,
-          "points": 0,
-          "rawPoints": 0,
-          "hitCost": 0,
-          "captain": "Rogers",
-          "captainPoints": 0,
-          "captainTotal": 0,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        }
-      ]
-    },
-    {
-      "entryId": 5801945,
-      "name": "Tom Dodd",
-      "teamName": "Rubber Digne Rapids",
-      "totalPoints": 665,
-      "leagueRank": 5,
-      "chargeableTransfers": 3,
-      "totalTransfers": 20,
-      "gameweeks": [
-        {
-          "gw": 1,
-          "points": 55,
-          "rawPoints": 55,
-          "hitCost": 0,
-          "captain": "Mateta",
           "captainPoints": 2,
           "captainTotal": 4,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 4,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 2,
-          "points": 129,
-          "rawPoints": 129,
-          "hitCost": 0,
-          "captain": "B.Fernandes",
-          "captainPoints": 23,
-          "captainTotal": 46,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 3,
-          "points": 36,
-          "rawPoints": 36,
-          "hitCost": 0,
-          "captain": "B.Fernandes",
-          "captainPoints": 2,
-          "captainTotal": 4,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 4,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 4,
-          "points": 65,
-          "rawPoints": 65,
-          "hitCost": 0,
-          "captain": "B.Fernandes",
-          "captainPoints": 2,
-          "captainTotal": 4,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 4,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 5,
-          "points": 60,
-          "rawPoints": 60,
-          "hitCost": 0,
-          "captain": "Palmer",
-          "captainPoints": 2,
-          "captainTotal": 4,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 4,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 6,
-          "points": 53,
-          "rawPoints": 53,
-          "hitCost": 0,
-          "captain": "B.Fernandes",
-          "captainPoints": 1,
-          "captainTotal": 2,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 4,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 7,
-          "points": 51,
-          "rawPoints": 51,
-          "hitCost": 0,
-          "captain": "Palmer",
-          "captainPoints": 2,
-          "captainTotal": 4,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 4,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 8,
-          "points": 22,
-          "rawPoints": 22,
-          "hitCost": 0,
-          "captain": "Palmer",
-          "captainPoints": -1,
-          "captainTotal": -2,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 4,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 9,
-          "points": 68,
-          "rawPoints": 68,
-          "hitCost": 0,
-          "captain": "Palmer",
-          "captainPoints": 8,
-          "captainTotal": 16,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 10,
-          "points": 65,
-          "rawPoints": 65,
-          "hitCost": 0,
-          "captain": "Isak",
-          "captainPoints": 8,
-          "captainTotal": 16,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 11,
-          "points": 36,
-          "rawPoints": 36,
-          "hitCost": 0,
-          "captain": "Isak",
-          "captainPoints": 5,
-          "captainTotal": 10,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 0,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 12,
-          "points": 25,
-          "rawPoints": 25,
-          "hitCost": 0,
-          "captain": "Isak",
-          "captainPoints": 2,
-          "captainTotal": 4,
-          "captainMultiplier": 2,
-          "tripleCaptain": false,
-          "captainFine": 4,
-          "ownsHaaland": false
-        },
-        {
-          "gw": 13,
-          "points": 0,
-          "rawPoints": 0,
-          "hitCost": 0,
-          "captain": "Isak",
-          "captainPoints": 0,
-          "captainTotal": 0,
           "captainMultiplier": 2,
           "tripleCaptain": false,
           "captainFine": 0,
@@ -1859,8 +1499,8 @@
       "entryId": 511719,
       "name": "Mark Austerberry",
       "teamName": "Real Strugglers",
-      "totalPoints": 659,
-      "leagueRank": 6,
+      "totalPoints": 718,
+      "leagueRank": 4,
       "chargeableTransfers": 13,
       "totalTransfers": 36,
       "gameweeks": [
@@ -2022,12 +1662,372 @@
         },
         {
           "gw": 13,
-          "points": 0,
-          "rawPoints": 0,
+          "points": 59,
+          "rawPoints": 59,
           "hitCost": 0,
           "captain": "Wirtz",
-          "captainPoints": 0,
-          "captainTotal": 0,
+          "captainPoints": 10,
+          "captainTotal": 20,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        }
+      ]
+    },
+    {
+      "entryId": 1692757,
+      "name": "Jack Greatorex",
+      "teamName": "Jack's XI",
+      "totalPoints": 702,
+      "leagueRank": 5,
+      "chargeableTransfers": 12,
+      "totalTransfers": 20,
+      "gameweeks": [
+        {
+          "gw": 1,
+          "points": 71,
+          "rawPoints": 71,
+          "hitCost": 0,
+          "captain": "Kelleher",
+          "captainPoints": 7,
+          "captainTotal": 14,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 2,
+          "points": 76,
+          "rawPoints": 84,
+          "hitCost": 8,
+          "captain": "B.Fernandes",
+          "captainPoints": 23,
+          "captainTotal": 46,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 3,
+          "points": 46,
+          "rawPoints": 46,
+          "hitCost": 0,
+          "captain": "Semenyo",
+          "captainPoints": 6,
+          "captainTotal": 12,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 4,
+          "points": 67,
+          "rawPoints": 67,
+          "hitCost": 0,
+          "captain": "João Pedro",
+          "captainPoints": 12,
+          "captainTotal": 24,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 5,
+          "points": 66,
+          "rawPoints": 66,
+          "hitCost": 0,
+          "captain": "Calvert-Lewin",
+          "captainPoints": 2,
+          "captainTotal": 4,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 4,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 6,
+          "points": 39,
+          "rawPoints": 39,
+          "hitCost": 0,
+          "captain": "B.Fernandes",
+          "captainPoints": 1,
+          "captainTotal": 2,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 4,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 7,
+          "points": 39,
+          "rawPoints": 39,
+          "hitCost": 0,
+          "captain": "João Pedro",
+          "captainPoints": 2,
+          "captainTotal": 4,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 4,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 8,
+          "points": 26,
+          "rawPoints": 26,
+          "hitCost": 0,
+          "captain": "Ødegaard",
+          "captainPoints": 3,
+          "captainTotal": 6,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 9,
+          "points": 46,
+          "rawPoints": 46,
+          "hitCost": 0,
+          "captain": "Ødegaard",
+          "captainPoints": 3,
+          "captainTotal": 6,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 10,
+          "points": 99,
+          "rawPoints": 99,
+          "hitCost": 0,
+          "captain": "Isak",
+          "captainPoints": 8,
+          "captainTotal": 16,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 11,
+          "points": 39,
+          "rawPoints": 39,
+          "hitCost": 0,
+          "captain": "Isak",
+          "captainPoints": 5,
+          "captainTotal": 10,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 12,
+          "points": 58,
+          "rawPoints": 58,
+          "hitCost": 0,
+          "captain": "Calvert-Lewin",
+          "captainPoints": 7,
+          "captainTotal": 21,
+          "captainMultiplier": 3,
+          "tripleCaptain": true,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 13,
+          "points": 30,
+          "rawPoints": 30,
+          "hitCost": 0,
+          "captain": "Rogers",
+          "captainPoints": 2,
+          "captainTotal": 4,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        }
+      ]
+    },
+    {
+      "entryId": 5801945,
+      "name": "Tom Dodd",
+      "teamName": "Rubber Digne Rapids",
+      "totalPoints": 696,
+      "leagueRank": 6,
+      "chargeableTransfers": 3,
+      "totalTransfers": 20,
+      "gameweeks": [
+        {
+          "gw": 1,
+          "points": 55,
+          "rawPoints": 55,
+          "hitCost": 0,
+          "captain": "Mateta",
+          "captainPoints": 2,
+          "captainTotal": 4,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 4,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 2,
+          "points": 129,
+          "rawPoints": 129,
+          "hitCost": 0,
+          "captain": "B.Fernandes",
+          "captainPoints": 23,
+          "captainTotal": 46,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 3,
+          "points": 36,
+          "rawPoints": 36,
+          "hitCost": 0,
+          "captain": "B.Fernandes",
+          "captainPoints": 2,
+          "captainTotal": 4,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 4,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 4,
+          "points": 65,
+          "rawPoints": 65,
+          "hitCost": 0,
+          "captain": "B.Fernandes",
+          "captainPoints": 2,
+          "captainTotal": 4,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 4,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 5,
+          "points": 60,
+          "rawPoints": 60,
+          "hitCost": 0,
+          "captain": "Palmer",
+          "captainPoints": 2,
+          "captainTotal": 4,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 4,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 6,
+          "points": 53,
+          "rawPoints": 53,
+          "hitCost": 0,
+          "captain": "B.Fernandes",
+          "captainPoints": 1,
+          "captainTotal": 2,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 4,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 7,
+          "points": 51,
+          "rawPoints": 51,
+          "hitCost": 0,
+          "captain": "Palmer",
+          "captainPoints": 2,
+          "captainTotal": 4,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 4,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 8,
+          "points": 22,
+          "rawPoints": 22,
+          "hitCost": 0,
+          "captain": "Palmer",
+          "captainPoints": -1,
+          "captainTotal": -2,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 4,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 9,
+          "points": 68,
+          "rawPoints": 68,
+          "hitCost": 0,
+          "captain": "Palmer",
+          "captainPoints": 8,
+          "captainTotal": 16,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 10,
+          "points": 65,
+          "rawPoints": 65,
+          "hitCost": 0,
+          "captain": "Isak",
+          "captainPoints": 8,
+          "captainTotal": 16,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 11,
+          "points": 36,
+          "rawPoints": 36,
+          "hitCost": 0,
+          "captain": "Isak",
+          "captainPoints": 5,
+          "captainTotal": 10,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 0,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 12,
+          "points": 25,
+          "rawPoints": 25,
+          "hitCost": 0,
+          "captain": "Isak",
+          "captainPoints": 2,
+          "captainTotal": 4,
+          "captainMultiplier": 2,
+          "tripleCaptain": false,
+          "captainFine": 4,
+          "ownsHaaland": false
+        },
+        {
+          "gw": 13,
+          "points": 32,
+          "rawPoints": 32,
+          "hitCost": 0,
+          "captain": "Isak",
+          "captainPoints": 2,
+          "captainTotal": 4,
           "captainMultiplier": 2,
           "tripleCaptain": false,
           "captainFine": 0,
@@ -2039,7 +2039,7 @@
       "entryId": 2742631,
       "name": "Lewis Hughes",
       "teamName": "You Just Got Kaned",
-      "totalPoints": 652,
+      "totalPoints": 689,
       "leagueRank": 7,
       "chargeableTransfers": 11,
       "totalTransfers": 28,
@@ -2202,12 +2202,12 @@
         },
         {
           "gw": 13,
-          "points": 0,
-          "rawPoints": 0,
+          "points": 39,
+          "rawPoints": 39,
           "hitCost": 0,
           "captain": "Palmer",
-          "captainPoints": 0,
-          "captainTotal": 0,
+          "captainPoints": 2,
+          "captainTotal": 4,
           "captainMultiplier": 2,
           "tripleCaptain": false,
           "captainFine": 0,
@@ -2219,7 +2219,7 @@
       "entryId": 5590560,
       "name": "Ryan Gaunt",
       "teamName": "Ryans XI",
-      "totalPoints": 597,
+      "totalPoints": 640,
       "leagueRank": 8,
       "chargeableTransfers": 15,
       "totalTransfers": 24,
@@ -2382,12 +2382,12 @@
         },
         {
           "gw": 13,
-          "points": 0,
-          "rawPoints": 0,
+          "points": 40,
+          "rawPoints": 40,
           "hitCost": 0,
           "captain": "Neto",
-          "captainPoints": 0,
-          "captainTotal": 0,
+          "captainPoints": 4,
+          "captainTotal": 8,
           "captainMultiplier": 2,
           "tripleCaptain": false,
           "captainFine": 0,
@@ -2399,7 +2399,7 @@
       "entryId": 2770502,
       "name": "Kyle Mckay",
       "teamName": "Beef Cherki",
-      "totalPoints": 541,
+      "totalPoints": 575,
       "leagueRank": 9,
       "chargeableTransfers": 23,
       "totalTransfers": 36,
@@ -2562,12 +2562,12 @@
         },
         {
           "gw": 13,
-          "points": -8,
-          "rawPoints": 0,
+          "points": 27,
+          "rawPoints": 35,
           "hitCost": 8,
           "captain": "Rogers",
-          "captainPoints": 0,
-          "captainTotal": 0,
+          "captainPoints": 2,
+          "captainTotal": 4,
           "captainMultiplier": 2,
           "tripleCaptain": false,
           "captainFine": 0,
@@ -2596,15 +2596,6 @@
       "description": "Captained B.Fernandes for 4 pts"
     },
     {
-      "entryId": 5801945,
-      "manager": "Tom Dodd",
-      "gw": 1,
-      "date": "2026-08-21T17:30:00Z",
-      "type": "CAPTAIN_FINE",
-      "amount": 4,
-      "description": "Captained Mateta for 4 pts"
-    },
-    {
       "entryId": 511719,
       "manager": "Mark Austerberry",
       "gw": 1,
@@ -2612,6 +2603,15 @@
       "type": "CAPTAIN_FINE",
       "amount": 4,
       "description": "Captained B.Fernandes for 4 pts"
+    },
+    {
+      "entryId": 5801945,
+      "manager": "Tom Dodd",
+      "gw": 1,
+      "date": "2026-08-21T17:30:00Z",
+      "type": "CAPTAIN_FINE",
+      "amount": 4,
+      "description": "Captained Mateta for 4 pts"
     },
     {
       "entryId": 2742631,
@@ -3046,15 +3046,6 @@
       "description": "Tzolis → Barnes"
     },
     {
-      "entryId": 5807891,
-      "manager": "Luke Waddington",
-      "gw": 5,
-      "date": "2026-09-18T17:30:00Z",
-      "type": "CAPTAIN_FINE",
-      "amount": 4,
-      "description": "Captained Gibbs-White for 4 pts"
-    },
-    {
       "entryId": 4314776,
       "manager": "Tom Pick",
       "gw": 5,
@@ -3064,6 +3055,15 @@
       "description": "Captained Calvert-Lewin for 4 pts"
     },
     {
+      "entryId": 5807891,
+      "manager": "Luke Waddington",
+      "gw": 5,
+      "date": "2026-09-18T17:30:00Z",
+      "type": "CAPTAIN_FINE",
+      "amount": 4,
+      "description": "Captained Gibbs-White for 4 pts"
+    },
+    {
       "entryId": 2324564,
       "manager": "Rob Dawson",
       "gw": 5,
@@ -3071,6 +3071,15 @@
       "type": "CAPTAIN_FINE",
       "amount": 4,
       "description": "Captained Delap for 2 pts"
+    },
+    {
+      "entryId": 511719,
+      "manager": "Mark Austerberry",
+      "gw": 5,
+      "date": "2026-09-18T17:30:00Z",
+      "type": "CAPTAIN_FINE",
+      "amount": 4,
+      "description": "Captained Gibbs-White for 4 pts"
     },
     {
       "entryId": 1692757,
@@ -3089,15 +3098,6 @@
       "type": "CAPTAIN_FINE",
       "amount": 4,
       "description": "Captained Palmer for 4 pts"
-    },
-    {
-      "entryId": 511719,
-      "manager": "Mark Austerberry",
-      "gw": 5,
-      "date": "2026-09-18T17:30:00Z",
-      "type": "CAPTAIN_FINE",
-      "amount": 4,
-      "description": "Captained Gibbs-White for 4 pts"
     },
     {
       "entryId": 2742631,
@@ -3190,6 +3190,15 @@
       "description": "Captained Gabriel for 4 pts"
     },
     {
+      "entryId": 511719,
+      "manager": "Mark Austerberry",
+      "gw": 6,
+      "date": "2026-10-10T10:00:00Z",
+      "type": "CAPTAIN_FINE",
+      "amount": 4,
+      "description": "Captained Saka for 4 pts"
+    },
+    {
       "entryId": 1692757,
       "manager": "Jack Greatorex",
       "gw": 6,
@@ -3206,15 +3215,6 @@
       "type": "CAPTAIN_FINE",
       "amount": 4,
       "description": "Captained B.Fernandes for 2 pts"
-    },
-    {
-      "entryId": 511719,
-      "manager": "Mark Austerberry",
-      "gw": 6,
-      "date": "2026-10-10T10:00:00Z",
-      "type": "CAPTAIN_FINE",
-      "amount": 4,
-      "description": "Captained Saka for 4 pts"
     },
     {
       "entryId": 2742631,
@@ -3298,6 +3298,15 @@
       "description": "Captained Gonzalo for 4 pts"
     },
     {
+      "entryId": 511719,
+      "manager": "Mark Austerberry",
+      "gw": 7,
+      "date": "2026-10-17T10:00:00Z",
+      "type": "CAPTAIN_FINE",
+      "amount": 4,
+      "description": "Captained Semenyo for 2 pts"
+    },
+    {
       "entryId": 1692757,
       "manager": "Jack Greatorex",
       "gw": 7,
@@ -3314,15 +3323,6 @@
       "type": "CAPTAIN_FINE",
       "amount": 4,
       "description": "Captained Palmer for 4 pts"
-    },
-    {
-      "entryId": 511719,
-      "manager": "Mark Austerberry",
-      "gw": 7,
-      "date": "2026-10-17T10:00:00Z",
-      "type": "CAPTAIN_FINE",
-      "amount": 4,
-      "description": "Captained Semenyo for 2 pts"
     },
     {
       "entryId": 2742631,
@@ -3451,15 +3451,6 @@
       "description": "Saka → Schade"
     },
     {
-      "entryId": 5807891,
-      "manager": "Luke Waddington",
-      "gw": 8,
-      "date": "2026-10-23T17:30:00Z",
-      "type": "CAPTAIN_FINE",
-      "amount": 4,
-      "description": "Captained Gibbs-White for 4 pts"
-    },
-    {
       "entryId": 4314776,
       "manager": "Tom Pick",
       "gw": 8,
@@ -3467,6 +3458,15 @@
       "type": "CAPTAIN_FINE",
       "amount": 4,
       "description": "Captained Calafiori for 2 pts"
+    },
+    {
+      "entryId": 5807891,
+      "manager": "Luke Waddington",
+      "gw": 8,
+      "date": "2026-10-23T17:30:00Z",
+      "type": "CAPTAIN_FINE",
+      "amount": 4,
+      "description": "Captained Gibbs-White for 4 pts"
     },
     {
       "entryId": 5801945,
@@ -3784,8 +3784,8 @@
       "description": "Gvardiol → Van Hecke"
     },
     {
-      "entryId": 5807891,
-      "manager": "Luke Waddington",
+      "entryId": 4314776,
+      "manager": "Tom Pick",
       "gw": 11,
       "date": "2026-11-21T11:00:00Z",
       "type": "CAPTAIN_FINE",
@@ -3793,8 +3793,8 @@
       "description": "Captained N.Jackson for 4 pts"
     },
     {
-      "entryId": 4314776,
-      "manager": "Tom Pick",
+      "entryId": 5807891,
+      "manager": "Luke Waddington",
       "gw": 11,
       "date": "2026-11-21T11:00:00Z",
       "type": "CAPTAIN_FINE",
@@ -3919,8 +3919,8 @@
       "description": "Yalcouyé → Wirtz"
     },
     {
-      "entryId": 5801945,
-      "manager": "Tom Dodd",
+      "entryId": 511719,
+      "manager": "Mark Austerberry",
       "gw": 12,
       "date": "2026-11-27T18:30:00Z",
       "type": "CAPTAIN_FINE",
@@ -3928,8 +3928,8 @@
       "description": "Captained Isak for 4 pts"
     },
     {
-      "entryId": 511719,
-      "manager": "Mark Austerberry",
+      "entryId": 5801945,
+      "manager": "Tom Dodd",
       "gw": 12,
       "date": "2026-11-27T18:30:00Z",
       "type": "CAPTAIN_FINE",

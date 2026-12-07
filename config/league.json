@@ -34,5 +34,12 @@
       "description": "August/September pot paid out",
       "date": "2025-09-28"
     }
+    {
+      "entryId": 5801945,
+      "type": "PRIZE_PAID",
+      "amount": -182,
+      "description": "October/Novemver pot paid out",
+      "date": "2025-11-30"
+    }
   ]
 }
